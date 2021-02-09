@@ -10,4 +10,4 @@ Alle fra gruppen var tilstedeværende.
 Mødet foregik på Zoom med vejleder, og herefter Discord
 
 Vi aftalte at mødes med vejleder kl. 09:30 til vejledermøder. Vi skal udarbejde et projektforslag til næste vejledermøde.
-Projektforslaget findes [her](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w).
+Projektforslaget findes [her](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w). Vi har afsendt projektforslaget til vejleder til kommentarer, så vi retter forslaget til på næste møde. 
