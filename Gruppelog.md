@@ -7,4 +7,4 @@ Gruppen udarbejdede en gruppekontrakt
 # Vejledermøde d. 09-02-2021:
 Alle fra gruppen var tilstedeværende.
 
-Vi aftalte at mødes med vejleder kl. 09:30 til vejledermøder.
+Vi aftalte at mødes med vejleder kl. 09:30 til vejledermøder. Vi skal udarbejde et projektforslag til næste vejledermøde.
