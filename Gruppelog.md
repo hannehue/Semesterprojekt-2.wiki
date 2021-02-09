@@ -2,7 +2,7 @@
 Alle fra gruppen var tilstedeværende
 
 
-Gruppen udarbejdede en [gruppekontrakt](https://docs.google.com/document/d/1kiTL0s77JtLTjSBXIwRe_TQ3JflG6zXsX92FrEVrhm8)
+Gruppen udarbejdede en [gruppekontrakt](https://docs.google.com/document/d/1kiTL0s77JtLTjSBXIwRe_TQ3JflG6zXsX92FrEVrhm8), til senere brug.
 
 # Vejledermøde d. 09-02-2021:
 Alle fra gruppen var tilstedeværende.
