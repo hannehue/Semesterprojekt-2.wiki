@@ -19,4 +19,5 @@ Vi aftalte fra starten at dette møde kom til at handle om at færdiggøre proje
 
 Vi startede med at gøre gruppenkontrakten færdig, med vores Belbin-roller.
 
-Derefter færdiggjorde vi vore krav og tilføjede dem til vore projektforslag efter forslag fra vejleder
+Derefter færdiggjorde vi vore krav og tilføjede dem til vore projektforslag efter forslag fra vejleder  
+Projektforslaget kan findes her: `<a href="https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w/edit?usp=sharing">Project forslag</a>`  
