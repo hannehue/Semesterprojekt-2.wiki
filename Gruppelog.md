@@ -22,5 +22,5 @@ Vi startede med at gøre gruppenkontrakten færdig, med vores Belbin-roller.
 Derefter færdiggjorde vi vore krav og tilføjede dem til vore projektforslag efter forslag fra vejleder  
 Projektforslaget kan findes her: [Projektforslag](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w/edit?usp=sharing) 
 
-Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme. Næste møde er tirsdag 16/2 kl. 9.
+Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme. Næste møde er tirsdag 16/2 kl. 9.  
 Tjek https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit  
