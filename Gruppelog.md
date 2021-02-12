@@ -11,3 +11,8 @@ Mødet foregik på Zoom med vejleder, og herefter Discord
 
 Vi aftalte at mødes med vejleder kl. 09:30 til vejledermøder. Vi skal udarbejde et projektforslag til næste vejledermøde.
 Projektforslaget findes [her](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w). Vi har afsendt projektforslaget til vejleder til kommentarer, så vi retter forslaget til på næste møde. Vi er også gået i gang med analyse af de givne krav, med brug af en MoSCoW-analyse. Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme. Næste møde er fredag 12/2 kl. 9.
+
+# Gruppemøde d. 12-02-2021:
+Alle fra gruppen var tilstedeværende.
+
+Vi aftalte fra starten at dette møde kom til at handle om at færdiggøre projektforslaget, men henblik på vores vejleders feedback. Dernæst vil vi begynde på, vores inceptionsdokument.
