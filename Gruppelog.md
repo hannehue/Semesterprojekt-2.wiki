@@ -18,3 +18,5 @@ Alle fra gruppen var tilstedeværende.
 Vi aftalte fra starten at dette møde kom til at handle om at færdiggøre projektforslaget, men henblik på vores vejleders feedback. Dernæst vil vi begynde på, vores inceptionsdokument.
 
 Vi startede med at gøre gruppenkontrakten færdig, med vores Belbin-roller.
+
+Derefter færdiggjorde vi vore krav og tilføjede dem til vore projektforslag efter forslag fra vejleder
