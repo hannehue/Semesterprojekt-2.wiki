@@ -1,38 +1,46 @@
-# Gruppemøde d. 05-02-2021:
-Alle fra gruppen var tilstedeværende.
-Mødet foregik på Discord
+# Gruppemøde d. 05-02-2021: Alle fra gruppen var tilstedeværende.  Mødet foregik
+på Discord
 
 
-Gruppen udarbejdede en [gruppekontrakt](https://docs.google.com/document/d/1kiTL0s77JtLTjSBXIwRe_TQ3JflG6zXsX92FrEVrhm8), til senere brug.
+Gruppen udarbejdede en
+[gruppekontrakt](https://docs.google.com/document/d/1kiTL0s77JtLTjSBXIwRe_TQ3JflG6zXsX92FrEVrhm8),
+til senere brug.
 
-# Vejledermøde d. 09-02-2021:
-Alle fra gruppen var tilstedeværende.
-Mødet foregik på Zoom med vejleder, og herefter Discord
+# Vejledermøde d. 09-02-2021: Alle fra gruppen var tilstedeværende.  Mødet
+foregik på Zoom med vejleder, og herefter Discord
 
-Vi aftalte at mødes med vejleder kl. 09:30 til vejledermøder. Vi skal udarbejde et projektforslag til næste vejledermøde.
-Projektforslaget findes [her](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w). Vi har afsendt projektforslaget til vejleder til kommentarer, så vi retter forslaget til på næste møde. Vi er også gået i gang med analyse af de givne krav, med brug af en MoSCoW-analyse. Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme. Næste møde er fredag 12/2 kl. 9.
+Vi aftalte at mødes med vejleder kl. 09:30 til vejledermøder. Vi skal udarbejde
+et projektforslag til næste vejledermøde.  Projektforslaget findes
+[her](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w).
+Vi har afsendt projektforslaget til vejleder til kommentarer, så vi retter
+forslaget til på næste møde. Vi er også gået i gang med analyse af de givne
+krav, med brug af en MoSCoW-analyse. Til næste gang læser vi hvad et
+inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme.
+Næste møde er fredag 12/2 kl. 9.
 
-# Gruppemøde d. 12-02-2021:
-Alle fra gruppen var tilstedeværende.
+# Gruppemøde d. 12-02-2021: Alle fra gruppen var tilstedeværende.
 
-Vi aftalte fra starten at dette møde kom til at handle om at færdiggøre projektforslaget, men henblik på vores vejleders feedback. Dernæst vil vi begynde på, vores inceptionsdokument.
+Vi aftalte fra starten at dette møde kom til at handle om at færdiggøre
+projektforslaget, men henblik på vores vejleders feedback. Dernæst vil vi
+begynde på, vores inceptionsdokument.
 
 Vi startede med at gøre gruppenkontrakten færdig, med vores Belbin-roller.
 
-Derefter færdiggjorde vi vore krav og tilføjede dem til vore projektforslag efter forslag fra vejleder  
-Projektforslaget kan findes her: [Projektforslag](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w/edit?usp=sharing) 
+Derefter færdiggjorde vi vore krav og tilføjede dem til vore projektforslag
+efter forslag fra vejleder  Projektforslaget kan findes her:
+[Projektforslag](https://docs.google.com/document/d/1eBXKCWmLpIjomLlbFqbt4kmc-O9j7vswCJNhiZ22M6w/edit?usp=sharing) 
 
-Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme. Næste møde er tirsdag 16/2 kl. 9.  
-Tjek https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit  
+Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi
+kan komme i gang med det samme. Næste møde er tirsdag 16/2 kl. 9.  Tjek
+https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit  
 
-# Gruppemøde og vejledermøde d. 16-02-2021:
-Alle fra gruppen var tilstedeværende, bortset fra Victor som var til læge. 
+# Gruppemøde og vejledermøde d. 16-02-2021: Alle fra gruppen var
+tilstedeværende, bortset fra Victor som var til læge. 
 
-## Vejledermøde kl 09:30
-### Kommentarer til projektforslag:
-Henrik syntes at det er en fin rettelse vi har lavet til projektforslaget. 
+## Vejledermøde kl 09:30 ### Kommentarer til projektforslag: Henrik syntes at
+det er en fin rettelse vi har lavet til projektforslaget. 
 
-### Information omkring inceptionsdokument
-Vi har vores checkliste til inceptionsdokumentet. 
+### Information omkring inceptionsdokument Vi har vores checkliste til
+inceptionsdokumentet. 
 
 2. marts er der møde med TV2, dette bliver relevant for arbejdet med krav.
