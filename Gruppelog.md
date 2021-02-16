@@ -24,3 +24,6 @@ Projektforslaget kan findes her: [Projektforslag](https://docs.google.com/docume
 
 Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at vi kan komme i gang med det samme. Næste møde er tirsdag 16/2 kl. 9.  
 Tjek https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit  
+
+# Gruppemøde og vejledermøde d. 16-02-2021:
+Alle fra gruppen var tilstedeværende, bortset fra Victor som var til læge. 
