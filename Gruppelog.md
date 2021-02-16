@@ -27,3 +27,7 @@ Tjek https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQq
 
 # Gruppemøde og vejledermøde d. 16-02-2021:
 Alle fra gruppen var tilstedeværende, bortset fra Victor som var til læge. 
+
+## Vejledermøde kl 09:30
+### Kommentarer til projektforslag:
+### Information omkring inceptionsdokument
