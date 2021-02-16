@@ -30,4 +30,9 @@ Alle fra gruppen var tilstedeværende, bortset fra Victor som var til læge.
 
 ## Vejledermøde kl 09:30
 ### Kommentarer til projektforslag:
+Henrik syntes at det er en fin rettelse vi har lavet til projektforslaget. 
+
 ### Information omkring inceptionsdokument
+Vi har vores checkliste til inceptionsdokumentet. 
+
+2. marts er der møde med TV2, dette bliver relevant for arbejdet med krav.
