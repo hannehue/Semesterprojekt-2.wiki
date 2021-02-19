@@ -1,5 +1,5 @@
-# Gruppemøde d. 05-02-2021: Alle fra gruppen var tilstedeværende.  Mødet foregik
-på Discord
+# Gruppemøde d. 05-02-2021: Alle fra gruppen var tilstedeværende.  
+Mødet foregik på Discord
 
 
 Gruppen udarbejdede en
@@ -44,3 +44,12 @@ det er en fin rettelse vi har lavet til projektforslaget.
   Vi har vores checkliste til inceptionsdokumentet. 
 
 2. marts er der møde med TV2, dette bliver relevant for arbejdet med krav.
+  
+# Gruppemøde d.19-02-2021:  
+Alle fra gruppen var tilstedeværende.  
+
+I tirsdags havde vi skrevet til vejlederen Henrik, men der er stadigvæk ikke noget svar fra ham.  
+Der var i gruppen tvivl om hvordan problemanalysen skulle laves.
+
+
+
