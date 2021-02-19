@@ -34,13 +34,13 @@ Til næste gang læser vi hvad et inceptionsdokument skal indeholde, således at
 kan komme i gang med det samme. Næste møde er tirsdag 16/2 kl. 9.  Tjek
 https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit  
 
-# Gruppemøde og vejledermøde d. 16-02-2021: Alle fra gruppen var
-tilstedeværende, bortset fra Victor som var til læge. 
-
+# Gruppemøde og vejledermøde d. 16-02-2021:  
+Alle fra gruppen var tilstedeværende, bortset fra Victor som var til læge. 
+  
 ## Vejledermøde kl 09:30 ### Kommentarer til projektforslag: Henrik syntes at
 det er en fin rettelse vi har lavet til projektforslaget. 
-
-### Information omkring inceptionsdokument Vi har vores checkliste til
-inceptionsdokumentet. 
+  
+### Information omkring inceptionsdokument
+  Vi har vores checkliste til inceptionsdokumentet. 
 
 2. marts er der møde med TV2, dette bliver relevant for arbejdet med krav.
