@@ -49,7 +49,10 @@ det er en fin rettelse vi har lavet til projektforslaget.
 Alle fra gruppen var tilstedeværende.  
 
 I tirsdags havde vi skrevet til vejlederen Henrik, men der er stadigvæk ikke noget svar fra ham.  
-Der var i gruppen tvivl om hvordan problemanalysen skulle laves.
+Der var i gruppen tvivl om hvordan problemanalysen skulle laves.  
+Der blev i dag skrevet lidt til inceptionsdokumentet, men der er stadig usikkerheds på hvilken retning vi skal tage det i.  
+Der blev også skrevet lidt til kravene og hvorfor vi i gruppen har taget de valg som vi nu har.
 
+Til sidst er der blevet skrevet en mail til Henrik vedrørende vejledermøde d. 23.
 
 
