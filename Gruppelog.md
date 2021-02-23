@@ -88,5 +88,8 @@ Alle fra gruppe var til stede til mødet.
 I dag skal vi have lavet:
   - Problemanalyse, problemformulering (færdiggøres)
   - Faglige vidensgrundlag (påbegyndes)
-  - Overordnet kravspecifikation (påbegyndes)
-    - Omkring brugsmønstre
+  - Overordnet kravspecifikation (påbegyndes) Omkring brugsmønstre
+    - Afgrænsning
+    - Brugsmønsterdiagram
+    - Aktørbeskrivelser
+    - Korte brugsmønsterbeskrivelser samt detaljeret beskrivelse af udvalgte, essentielle brugsmønstre
