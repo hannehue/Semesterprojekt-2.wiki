@@ -82,3 +82,11 @@ Alle fra gruppe var til stede til mødet.
 
   Mødes klokken 8:00 i stedet for klokken 9:30. Hvis vi har spørgsmål til krav,
   hvis der er nogle uklarheder skal vi huske at få dem stille til TV2.
+
+## Gruppemøde
+
+I dag skal vi have lavet:
+  - Problemanalyse, problemformulering (færdiggøres)
+  - Faglige vidensgrundlag (påbegyndes)
+  - Overordnet kravspecifikation (påbegyndes)
+    - Omkring brugsmønstre
