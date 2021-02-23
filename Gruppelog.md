@@ -55,4 +55,4 @@ Der blev også skrevet lidt til kravene og hvorfor vi i gruppen har taget de val
 
 Til sidst er der blevet skrevet en mail til Henrik vedrørende vejledermøde d. 23.
 
-
+# Gruppemøde og vejledermøde d. 23-02-2021:  
