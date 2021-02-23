@@ -57,7 +57,7 @@ Til sidst er der blevet skrevet en mail til Henrik vedrørende vejledermøde d. 
 
 # Gruppemøde og vejledermøde d. 23-02-2021:  
 ## Vejledermøde
-Hvad syntes du om vores problemanalyse og problemformulering? Hvad kan vi gøre bedre? 
-Skal problemformuleringen uddybes mere?
-Er kravene gode nok, eller skal de udpensles yderligere?
+Hvad syntes du om vores problemanalyse og problemformulering? Hvad kan vi gøre bedre?   
+Skal problemformuleringen uddybes mere?  
+Er kravene gode nok, eller skal de udpensles yderligere?  
 Hvor kan vi bedst kontakte dig?
