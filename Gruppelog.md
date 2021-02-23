@@ -59,7 +59,9 @@ Til sidst er der blevet skrevet en mail til Henrik vedrørende vejledermøde d. 
 Alle fra gruppe var til stede til mødet.
 
 ## Vejledermøde
-  - Hvad syntes du om vores problemanalyse og problemformulering? Hvad kan vi gøre bedre?   
+  - Hvad syntes du om vores problemanalyse og problemformulering? Hvad kan vi
+    gøre bedre? Er det nok med det problemtræ vi har lavet?
+    - 
   - Skal problemformuleringen uddybes mere?  
   - Er kravene gode nok, eller skal de udpensles yderligere?  
   - Er afgrænsningen for kort?  
