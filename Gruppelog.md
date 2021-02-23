@@ -61,10 +61,24 @@ Alle fra gruppe var til stede til mødet.
 ## Vejledermøde
   - Hvad syntes du om vores problemanalyse og problemformulering? Hvad kan vi
     gøre bedre? Er det nok med det problemtræ vi har lavet?
-    - 
+    - Vi kunne godt komme ind på omkring traditioner, i forhold til lov om
+      krediteringer og rulletekster. 
   - Skal problemformuleringen uddybes mere?  
+    - Hvordan vil vi besvare problemformuleringen? Vi skal have underbygning på
+      vores påstand omkring TV 2, hvis det skal med. Vi skal sørge for at kunne
+      besvare vores problemformulering. 
+      Ex. hvordan kan vi lave et system? Underspørgsmålene skal underbygge vores
+      problemformulering.
   - Er kravene gode nok, eller skal de udpensles yderligere?  
+    - Vi skal bare have sat dem op som brugsmønstre. Hvis et krav ikke passer
+      som et brugsmønster skal vi sætte det som et supplerende krav.
   - Er afgrænsningen for kort?  
+    - Vi laver en prototype der dækker et område.
   - Hvor kan vi bedst kontakte dig?
 
   - Hvad skal med i det faglige vidensgrundlag? Hvad er vigtigt at få med?  
+    - Unified process, SCRUM, objekt orienteret programmering, UML. Hvis det er
+      relevant for hele projektet.
+
+  Mødes klokken 8:00 i stedet for klokken 9:30. Hvis vi har spørgsmål til krav,
+  hvis der er nogle uklarheder skal vi huske at få dem stille til TV2.
