@@ -88,6 +88,11 @@ Alle fra gruppe var til stede til mødet.
 I dag skal vi have lavet:
   - Problemanalyse, problemformulering (færdiggøres)
   - Faglige vidensgrundlag (påbegyndes)
+    - Unified Process
+    - SCRUM
+    - Objekt-orienteret programmering
+    - UML
+    - Andre spændende ting
   - Overordnet kravspecifikation (påbegyndes) Omkring brugsmønstre
     - Afgrænsning
     - Brugsmønsterdiagram
