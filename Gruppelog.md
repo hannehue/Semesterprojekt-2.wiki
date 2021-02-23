@@ -56,8 +56,12 @@ Der blev også skrevet lidt til kravene og hvorfor vi i gruppen har taget de val
 Til sidst er der blevet skrevet en mail til Henrik vedrørende vejledermøde d. 23.
 
 # Gruppemøde og vejledermøde d. 23-02-2021:  
+Alle fra gruppe var til stede til mødet.
+
 ## Vejledermøde
 Hvad syntes du om vores problemanalyse og problemformulering? Hvad kan vi gøre bedre?   
 Skal problemformuleringen uddybes mere?  
 Er kravene gode nok, eller skal de udpensles yderligere?  
 Hvor kan vi bedst kontakte dig?
+
+Hvad skal med i det faglige vidensgrundlag? Hvad er vigtigt at få med?  
