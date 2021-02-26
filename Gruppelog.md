@@ -100,7 +100,7 @@ I dag skal vi have lavet:
     - Korte brugsmønsterbeskrivelser samt detaljeret beskrivelse af udvalgte, essentielle brugsmønstre  
   
 
-# Gruppemøde og vejledermøde d. 26-02-2021:  
+# Gruppemøde d. 26-02-2021:  
 Alle fra gruppe var til stede til mødet.
 I dag er der blevet forsat fra sidst med inceptionsdokumentet:
   - Faglige vidensgrundlag (fortsættes - færdiggøring)
