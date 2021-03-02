@@ -125,3 +125,6 @@ I dag er der blevet forsat fra sidst med inceptionsdokumentet:
 
 ## Kundemøde
 
+[Link til kundemøde](Kundemøde.md)
+
+
