@@ -78,3 +78,30 @@ med en rapport af en eller anden form.
 
 Man kunne jo flytte logoerne til tidligere i rulleteksterne. Men i dag får man
 ingen promovering, fordi folk zapper videre med det samme.
+
+#### Liste over brugte kategorier:
+Han kan sende den.
+
+#### Hvilke ricisi kan systemet have for TV 2?
+Datakvalitet er meget vigtig, fordi der er nogen der skal have penge for det, så
+det er meget vigtigt at data er korrekt. Det er også meget vigtigt, hvad angår
+oppetid, man skal have et system der oppetidmæssigt kan måle sig med
+rulleteksterne (der altid virker).
+
+#### Visning af programtider
+Man kunne basere sig på EPG-backenden, der leverer data til TVTID.
+
+#### Scope
+Hvordan når man har consumer-enden, kunne man have et katalog form?
+
+Man kunne forestille sig at man ville integrere det ind i TV 2 Play og TVTID. Jo
+mere brugervenligt en frontend er, jo oftere vil det blive brugt.
+
+Brugervenlighed er et kunne hurtigt frem til det man søger.
+
+#### Oplysninger om krediterede personer
+
+Det nemmeste for TV 2 ville være at krediterede personer skulle kunne logge ind
+og ændre deres egne informationer.
+
+#### Hvad er EPG, hvad indeholder det?
