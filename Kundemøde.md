@@ -104,4 +104,3 @@ Brugervenlighed er et kunne hurtigt frem til det man søger.
 Det nemmeste for TV 2 ville være at krediterede personer skulle kunne logge ind
 og ændre deres egne informationer.
 
-#### Hvad er EPG, hvad indeholder det?
