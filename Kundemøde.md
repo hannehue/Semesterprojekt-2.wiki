@@ -64,4 +64,17 @@ henvise til.
 
 QR-koden skal vises relativt længe i Picture-in-Picture. 
 
-####
+#### Unique persons?
+
+Hvad er tankerne med at to personer kan eksistere samtidig? To roller skal kunne
+pege på den samme person.
+
+#### Hvordan skal adgang for den finansielle afdeling være? 
+
+Det ville være således at systemet pushede noget information. Det ville være nok
+med en rapport af en eller anden form.
+
+#### Kunne det tænkes at fjerne rulletekster gav mindre promovering?
+
+Man kunne jo flytte logoerne til tidligere i rulleteksterne. Men i dag får man
+ingen promovering, fordi folk zapper videre med det samme.
