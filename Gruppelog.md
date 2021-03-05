@@ -130,7 +130,7 @@ Alle i gruppen tog ansvar for at skrive deres egne noter som herefter blev samle
 ## Vejleder- og gruppemøde
 Rimelig kort møde, vi gik i gennem hvad vi havde fået ud af vores kundemøde og hvad der ellers skulle foretages til næste gang.  
 
-#Gruppemøde 5. Marts
+#G ruppemøde 5. Marts
 I dag var alle i gruppen var tilstede.
 I dag blev der fortsat på inceptionsdokumentet, det er ved at blive færdiggjort.
   - Faglige vidensgrundlag (færdiggøring)
