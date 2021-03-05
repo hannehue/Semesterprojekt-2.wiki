@@ -122,9 +122,27 @@ I dag er der blevet forsat fra sidst med inceptionsdokumentet:
     - Proces og værktøjer
 
 # Kunde-, vejleder- og gruppemøde 2. Marts
-
+Alle var tilstede.
 ## Kundemøde
+Alle i gruppen tog ansvar for at skrive deres egne noter som herefter blev samlet sammen efter kundemødet. Hans tog ansvar for at stille spørgsmål under kundemødet.
+[Link til kundemøde](Kundemøde)  
+  
+## Vejleder- og gruppemøde
+Rimelig kort møde, vi gik i gennem hvad vi havde fået ud af vores kundemøde og hvad der ellers skulle foretages til næste gang.  
 
-[Link til kundemøde](Kundemøde)
+#Gruppemøde 5. Marts
+I dag var alle i gruppen var tilstede.
+I dag blev der fortsat på inceptionsdokumentet, det er ved at blive færdiggjort.
+  - Faglige vidensgrundlag (færdiggøring)
+    - ER og EER diagrammer
+    - Eksisterende løsninger
+  - Overordnet kravspecifikation (færdiggøres) Omkring brugsmønstre (der var nogle enkelte ting som skulle opdateres efter kundemødet
+    - Brugsmønsterdiagram
+    - Aktørbeskrivelser
+    - Korte brugsmønsterbeskrivelser samt detaljeret beskrivelse af udvalgte, essentielle brugsmønstre 
+  - Metode i elaberationsfasen (Startes og førdiggøres
+  - Ressourcer (startes og færdiggøres)
+  - Konklusion (startes)  
+Der bliver skrevet på Teams til vejleder Henrik, om han kunne tjekke tingene igennem til vejleder møde 9. Marts. Hvis der er nogle ting vi mangler eller skal omskrive så har vi stadig tid til det.
 
 
