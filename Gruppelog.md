@@ -149,11 +149,11 @@ Der bliver skrevet på Teams til vejleder Henrik, om han kunne tjekke tingene ig
 # Gruppemøde og vejledermøde d. 09-03-2021:  
 Alle fra gruppe var til stede til mødet.  
 Der blev diskuteret under vejleder mødet hvad der skulle nås at laves på inceptionsdokumentet inden det skal sendes afsted Fredag d.12 klokken 12. Efter vejledermødet valgte vi 3 som skulle reviewe andres inceptionsdokument og tre som skulle afsende og opdatere inceptionsdokumentet efter at have modtaget reviews. Opdelingen er som følger:  
-Reviewere:  
+## Reviewere:  
   - Victor Frank Bruun
   - Jesper Bork Diederichsen
   - Jonas Lyngsø Beltoft  
-Producenter:  
+## Producenter:  
   - Hans Rosenfeldt Pedersen
   - Casper McGuire Stillinge
   - Peter Heilbo Ratgen  
