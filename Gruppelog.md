@@ -147,17 +147,17 @@ I dag blev der fortsat på inceptionsdokumentet, det er ved at blive færdiggjor
 Der bliver skrevet på Teams til vejleder Henrik, om han kunne tjekke tingene igennem til vejleder møde 9. Marts. Hvis der er nogle ting vi mangler eller skal omskrive så har vi stadig tid til det.
 
 # Gruppemøde og vejledermøde d. 09-03-2021:  
-Alle fra gruppe var til stede til mødet.
-Der blev diskuteret under vejleder mødet hvad der skulle nås at laves på inceptionsdokumentet inden det skal sendes afsted Fredag d.12 klokken 12. Efter vejledermødet valgte vi 3 som skulle reviewe andres inceptionsdokument og tre som skulle afsende og opdatere inceptionsdokumentet efter at have modtaget reviews. Opdelingen er som følger:
-Reviewere:
+Alle fra gruppe var til stede til mødet.  
+Der blev diskuteret under vejleder mødet hvad der skulle nås at laves på inceptionsdokumentet inden det skal sendes afsted Fredag d.12 klokken 12. Efter vejledermødet valgte vi 3 som skulle reviewe andres inceptionsdokument og tre som skulle afsende og opdatere inceptionsdokumentet efter at have modtaget reviews. Opdelingen er som følger:  
+Reviewere:  
   - Victor Frank Bruun
   - Jesper Bork Diederichsen
-  - Jonas Lyngsø Beltoft
-Producenter:
+  - Jonas Lyngsø Beltoft  
+Producenter:  
   - Hans Rosenfeldt Pedersen
   - Casper McGuire Stillinge
-  - Peter Heilbo Ratgen
-Efter udvalget på denne måde gik vi igang med at skrive på inceptionsdokumentet ud fra hvad vi havde fået at vide under vejledermødet. Vi fik lavet følgende ting:
+  - Peter Heilbo Ratgen  
+Efter udvalget på denne måde gik vi igang med at skrive på inceptionsdokumentet ud fra hvad vi havde fået at vide under vejledermødet.   Vi fik lavet følgende ting:  
   - Vi skulle lave nogle detaljeret brugsmønstre, vi fik lavet 2. Resten bliver lavet i næste fase.
   - Der skulle skrive noget om FURPS+
   - yderligere fik vi tilføjet nogle ikke funktionelle krav
