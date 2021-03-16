@@ -51,8 +51,7 @@ en smule kludret.
 Victor Røer mener at vi har blandet vidensgrundlaget sammen med hvor vi har
 tænkt os at bruge videngrundlaget. Dette skulle måske være i et metodeafsnit.
 
-I OOP-afsnittet omkring abstraktion, skal også fokusere på dev.  
-
+I OOP-afsnittet omkring abstraktion, fokuserer på udvikleren og ikke på brugeren.
 UML kan opdeles i to sektioner.  
 
 Vi mangler lidt grundlæggende viden omkring SCRUM. Vi referer til at rundt
