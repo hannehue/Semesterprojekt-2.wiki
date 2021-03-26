@@ -163,4 +163,18 @@ Efter udvalget på denne måde gik vi igang med at skrive på inceptionsdokument
   - Der skulle skrive noget om FURPS+
   - yderligere fik vi tilføjet nogle ikke funktionelle krav
 
+# Reviews d. 16-03-2021: 
+Der var en del ting vi skulle have rettet til, alle noter er blevet skrevet ind i Review siden her i wiki.  
+Efter at inceptionsdokumentet blev reviewet blev der gået i gennem inceptionsdokumentet for fejl. Efter vi var færdige skulle der læses korrektur.  
 
+#Gruppemøde d.18-03-2021
+sidste rettelser på inceptionsdokument inden aflevering.  
+
+# Gruppemøde og vejledermøde d. 23-03-2021:  
+Alle fra gruppe var til stede til mødet.  
+Der var ikke så meget til vejledermøde, gruppen skulle i gang med elaborationsfasen.  
+Der blev udarbejdet en GUI-design i gruppen, der blev arbejdet videre på brugsmønsterrealisering og klassediagram.  
+
+#Gruppemøde d. 25-03-2021:
+Alle fra gruppen var tilstede.  
+Der er blevet oprettet java-opsættet for projektet med Maven, og der er blevet sikret alle kan komme på. Der er blevet udvalgt roller for SCRUM og forberedt noget project backlog til sprints.  
