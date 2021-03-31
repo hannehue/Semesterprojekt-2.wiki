@@ -189,5 +189,7 @@ Der blev lavet følgende klasser:
 Credit, Company, Production, Show, Season, Episode, Movie
 
 Production klassen afventer at Category Enum bliver lavet
+
 Movie klassen afventer at Person klassen & Role Enum bliver lavet
+
 Der er laver udkommenteringer på implementationen af disse elementer i de gældende klasser
