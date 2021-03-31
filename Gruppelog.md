@@ -181,3 +181,13 @@ Der blev udarbejdet en GUI-design i gruppen, der blev arbejdet videre på brugsm
 # Gruppemøde d. 25-03-2021:  
 Alle fra gruppen var tilstede.  
 Der er blevet oprettet java-opsættet for projektet med Maven, og der er blevet sikret alle kan komme på. Der er blevet udvalgt roller for SCRUM og forberedt noget project backlog til sprints.  
+
+# Sprintmøde d. 31-03-2021
+Hans og Victor var til stede, da de havde aftalt at arbejde på deres uddelegerede opgaver 
+Der blev arbejdet i pair-programming
+Der blev lavet følgende klasser:
+Credit, Company, Production, Show, Season, Episode, Movie
+
+Production klassen afventer at Category Enum bliver lavet
+Movie klassen afventer at Person klassen & Role Enum bliver lavet
+Der er laver udkommenteringer på implementationen af disse elementer i de gældende klasser
